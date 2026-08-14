@@ -8,6 +8,11 @@
     "directory": "./dist",
     "binding": "ASSETS",
   },
+  "send_email": [
+    {
+      "name": "EMAIL",
+    },
+  ],
   "observability": {
     "enabled": true,
   },
