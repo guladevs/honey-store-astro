@@ -24,7 +24,6 @@ export default defineConfig({
       }),
       // Secret: vive solo en el runtime del Worker, nunca en el bundle.
       // En local salen de .dev.vars; en producción, de `wrangler secret put`.
-      RESEND_API_KEY: envField.string({ context: "server", access: "secret" }),
       // Casilla que recibe las consultas del formulario.
       CONTACT_TO_EMAIL: envField.string({ context: "server", access: "secret" }),
       // Remitente: tiene que ser un dominio verificado en Resend.
